@@ -1,0 +1,43 @@
+body{
+    background-color: black;
+    margin: 5px;
+    padding: 5px;
+}
+header{
+    font-size: 30px;
+    text-align: center;
+    width: 1325px;
+    height: 225px;
+    background: green;
+    padding: 5px;
+    margin: 5px;
+}
+main img{
+    width: 1000px;
+    height: 300px;
+    margin: 10px;
+    padding: 10px;
+}
+section{
+    font-size: 20px;
+    text-align: center;
+}
+section table{
+    margin: 10px;
+    padding: 10px;
+    width: 1300px;
+    height: 400px;
+    text-align: center;
+}
+section table img{
+    width: 350px;
+    height: 150px;
+}
+
+footer table{
+    width: 1325px;
+    height: 225px;
+    text-align: center;
+    font-size: 15px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
